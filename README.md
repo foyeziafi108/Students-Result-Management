@@ -1,6 +1,8 @@
 
 Student Result Management 
+
 📌 Project Overview
+
 The Student Result Management System is a simple web-based application developed using HTML, CSS, and JavaScript. It helps users manage student information, store subject marks, calculate total marks and average marks, and generate grades automatically.
 The system also allows users to search students, filter results by grade, and delete student records. Student data is stored in LocalStorage, so the records remain available even after refreshing the browser.
 

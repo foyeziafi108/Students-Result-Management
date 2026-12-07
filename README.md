@@ -7,6 +7,7 @@ The Student Result Management System is a simple web-based application developed
 The system also allows users to search students, filter results by grade, and delete student records. Student data is stored in LocalStorage, so the records remain available even after refreshing the browser.
 
 ✨ Features
+
 - Add student information and subject marks.
 - Validate all input fields.
 - Prevent duplicate Student IDs.
@@ -21,12 +22,6 @@ The system also allows users to search students, filter results by grade, and de
 - Store student records using LocalStorage.
 - Keep data available after refreshing the page.
 
-🛠️ Technologies Used
-- HTML5 – Structure of the application.
-- CSS3 – Styling and layout.
-- JavaScript – Functionality and calculations.
-- LocalStorage – Store student records.
-
 📂 Project Structure
 
 Student-Result-Management-System/
@@ -40,6 +35,7 @@ Student-Result-Management-System/
 └── README.md
 
 📚 JavaScript Concepts Implemented
+
 - Functions and Conditional Statements
 - DOM Manipulation
 - Event Handling

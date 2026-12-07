@@ -29,7 +29,7 @@ The system also allows users to search students, filter results by grade, and de
 
 Student-Result-Management-System/
 │
-├── index.html
+├── index.html                                                                                                                              
 ├── style.css
 ├── script.js
 └── README.md

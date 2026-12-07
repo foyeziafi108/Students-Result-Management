@@ -28,10 +28,13 @@ The system also allows users to search students, filter results by grade, and de
 📂 Project Structure
 
 Student-Result-Management-System/
-│
-├── index.html                                                                                                                              
+
+├── index.html   
+
 ├── style.css
+
 ├── script.js
+
 └── README.md
 
 📚 JavaScript Concepts Implemented
@@ -50,7 +53,11 @@ Student-Result-Management-System/
 - Form Validation
 
 👩‍💻 Project Type
+
 Academic Individual Assignment
+
 Project Name: Student Result Management System
+
 Department: Computer and Communication Engineering (CCE)
+
 University: International Islamic University Chittagong (IIUC)
